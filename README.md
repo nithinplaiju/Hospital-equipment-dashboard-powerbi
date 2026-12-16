@@ -2,11 +2,11 @@
 
 
 
-## 1. Project Overview
+##  Project Overview
 
 This project is an interactive Power BI dashboard that gives hospital management a clear view of the condition of their medical equipment. It was designed from a biomedical engineer's perspective, covering equipment availability, maintenance schedules, breakdowns, downtime and service costs.
 
-## 2. Business Problem
+##  Business Problem
 
 Hospitals depend on equipment such as ventilators, defibrillators and X-ray machines. When a device is overdue for service or breaks down, patient care can be affected.
 
@@ -18,7 +18,7 @@ Management needs to know quickly:
 - Which devices lose the most time to downtime
 - Which devices have missed their maintenance date
 
-## 3. Objectives
+##  Objectives
 
 1. Monitor equipment status and availability.
 2. Analyse the distribution of equipment across departments.
@@ -26,7 +26,7 @@ Management needs to know quickly:
 4. Identify equipment with the highest downtime.
 5. Flag overdue maintenance so action can be taken.
 
-## 4. Dataset
+##  Dataset
 
 A sample dataset of 50 medical devices, created  to simulate hospital equipment records. **It is not real hospital data.**
 
@@ -46,14 +46,14 @@ Equipment types: ECG machine, patient monitor, ventilator, infusion pump, defibr
 
 Departments: ICU, Emergency, Cardiology, Radiology, General Ward, OT and CSSD.
 
-## 5. Tools and Skills
+##  Tools and Skills
 
 - **Power BI Desktop** for report design
 - **Power Query** for loading the CSV and checking data types
 - **DAX** for a calculated column and measures
 - **Data visualisation** for KPI cards, donut chart, bar charts, table and slicer
 
-## 6. Methodology
+##  Methodology
 
 1. **Data loading:** Imported `equipment.csv` into Power BI and confirmed text, date and number data types in Power Query.
 2. **Calculated column:** Created `Maintenance Alert`, which labels each device as Overdue or OK by comparing its due date with a fixed report date.
@@ -79,7 +79,7 @@ Overdue Maintenance = CALCULATE(COUNTROWS(Equipment), Equipment[Maintenance Aler
 
 The report date is fixed at **9 November 2026** so the figures stay consistent whenever the file is opened.
 
-## 7. Dashboard Components
+##  Dashboard Components
 
 | Component                                                             | Purpose                                |
 | --------------------------------------------------------------------- | -------------------------------------- |
@@ -91,7 +91,7 @@ The report date is fixed at **9 November 2026** so the figures stay consistent w
 | Overdue Maintenance table                                             | Devices that missed their service date |
 | Department slicer                                                     | Filters the whole page by department   |
 
-## 8. Key Findings
+##  Key Findings
 
 - 42 of 50 devices (84%) are operational; 5 are under maintenance and 3 have broken down.
 - ICU (12) and Emergency (11) hold the most equipment.
@@ -99,20 +99,20 @@ The report date is fixed at **9 November 2026** so the figures stay consistent w
 - Ventilators (69 hours) and X-ray machines (62 hours) have the highest downtime.
 - 6 devices were overdue for maintenance on the report date, including 2 breakdowns (an X-ray machine and an ECG machine).
 
-## 9. Recommendations
+##  Recommendations
 
 1. Prioritise preventive maintenance for ventilators and X-ray machines, which combine high cost with high downtime.
 2. Service the 6 overdue devices first, starting with the X-ray machine that is 60 days overdue.
 3. Keep backup units in ICU and Emergency, where equipment concentration is highest.
 4. Review replacement plans for devices with repeated breakdowns.
 
-## 10. Limitations
+##  Limitations
 
 - The dataset is simulated and small (50 records).
 - Each device has a single cost and downtime value, so monthly trends are not shown.
 - The report date is fixed rather than live.
 
-## 11. Repository Contents
+##  Repository Contents
 
 | File                                             | Description                                  |
 | ------------------------------------------------ | -------------------------------------------- |
@@ -122,12 +122,12 @@ The report date is fixed at **9 November 2026** so the figures stay consistent w
 | `Hospital_Equipment_Dashboard.pdf`               | PDF export of the dashboard                  |
 | `Hospital_Equipment_Dashboard_Presentation.pptx` | Project presentation                         |
 
-## 12. How to Use
+##  How to Use
 
 1. Download `Hospital_Equipment_Dashboard.pbix`.
 2. Open it in Power BI Desktop.
 3. If asked, point the data source to your local copy of `equipment.csv`.
 
-## 13. Author
+##  Author
 
 &#x20;Nithin p Laiju
