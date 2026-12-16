@@ -1,0 +1,51 @@
+Equipment_ID,Equipment_Name,Department,Status,Last_Maintenance,Next_Maintenance,Downtime_Hours,Maintenance_Cost,Criticality
+EQ001,ECG Machine,Cardiology,Operational,2026-10-10,2026-12-10,2,1500,High
+EQ002,Patient Monitor,ICU,Operational,2026-09-15,2026-11-15,1,2000,High
+EQ003,Ventilator,ICU,Under Maintenance,2026-08-10,2026-10-10,24,5000,High
+EQ004,Infusion Pump,ICU,Operational,2026-10-20,2026-12-20,3,1000,High
+EQ005,Defibrillator,Emergency,Operational,2026-09-05,2026-11-05,0,2500,High
+EQ006,Ultrasound,Radiology,Operational,2026-10-01,2026-12-01,2,3000,Medium
+EQ007,X-Ray Machine,Radiology,Breakdown,2026-07-10,2026-09-10,48,12000,High
+EQ008,ECG Machine,Emergency,Operational,2026-10-15,2026-12-15,1,1500,Medium
+EQ009,Suction Machine,ICU,Operational,2026-09-20,2026-11-20,0,800,Medium
+EQ010,Patient Monitor,General Ward,Under Maintenance,2026-08-15,2026-10-15,12,1800,High
+EQ011,Infusion Pump,General Ward,Operational,2026-10-25,2026-12-25,1,900,Medium
+EQ012,Autoclave,CSSD,Operational,2026-09-01,2026-11-01,5,4000,High
+EQ013,Defibrillator,Emergency,Operational,2026-10-05,2026-12-05,0,2000,High
+EQ014,ECG Machine,Cardiology,Breakdown,2026-08-01,2026-10-01,18,1500,Medium
+EQ015,Patient Monitor,General Ward,Operational,2026-10-18,2026-12-18,2,1800,Medium
+EQ016,Ventilator,ICU,Operational,2026-10-12,2026-12-12,3,4800,High
+EQ017,Ventilator,ICU,Operational,2026-09-25,2026-11-25,2,5000,High
+EQ018,Ventilator,Emergency,Operational,2026-10-08,2026-12-08,4,4900,High
+EQ019,Patient Monitor,ICU,Operational,2026-10-22,2026-12-22,1,2000,High
+EQ020,Ventilator,ICU,Under Maintenance,2026-10-05,2026-12-05,20,5200,High
+EQ021,Patient Monitor,Emergency,Operational,2026-09-28,2026-11-28,2,1900,High
+EQ022,Infusion Pump,ICU,Operational,2026-10-14,2026-12-14,1,1000,High
+EQ023,Infusion Pump,Emergency,Operational,2026-09-18,2026-11-18,2,950,Medium
+EQ024,Defibrillator,Cardiology,Operational,2026-10-02,2026-12-02,0,2400,High
+EQ025,Defibrillator,ICU,Operational,2026-09-22,2026-11-22,1,2200,High
+EQ026,ECG Machine,General Ward,Operational,2026-10-27,2026-12-27,1,1400,Low
+EQ027,ECG Machine,ICU,Operational,2026-10-09,2026-12-09,2,1500,Medium
+EQ028,Ultrasound,Cardiology,Operational,2026-09-30,2026-11-30,3,3200,Medium
+EQ029,Ultrasound,Emergency,Operational,2026-10-16,2026-12-16,2,3000,Medium
+EQ030,X-Ray Machine,Emergency,Operational,2026-10-03,2026-12-03,6,11000,High
+EQ031,Infusion Pump,OT,Under Maintenance,2026-10-07,2026-12-07,10,1100,High
+EQ032,Patient Monitor,OT,Operational,2026-10-21,2026-12-21,1,2100,High
+EQ033,Suction Machine,OT,Operational,2026-09-26,2026-11-26,1,850,Medium
+EQ034,Suction Machine,Emergency,Operational,2026-10-13,2026-12-13,0,800,Medium
+EQ035,Autoclave,CSSD,Operational,2026-09-14,2026-11-14,4,4200,High
+EQ036,Autoclave,OT,Operational,2026-10-24,2026-12-24,3,3900,High
+EQ037,Defibrillator,General Ward,Operational,2026-10-11,2026-12-11,0,2000,Medium
+EQ038,Ultrasound,Radiology,Breakdown,2026-08-20,2026-11-20,36,3500,High
+EQ039,X-Ray Machine,Radiology,Operational,2026-09-17,2026-11-17,8,11500,High
+EQ040,ECG Machine,Cardiology,Operational,2026-10-19,2026-12-19,1,1450,Medium
+EQ041,Patient Monitor,Cardiology,Operational,2026-10-06,2026-12-06,2,1900,High
+EQ042,Patient Monitor,General Ward,Operational,2026-09-24,2026-11-24,1,1800,Low
+EQ043,Infusion Pump,General Ward,Operational,2026-10-29,2026-12-29,0,900,Low
+EQ044,Ventilator,Emergency,Under Maintenance,2026-10-10,2026-12-10,16,5100,High
+EQ045,Suction Machine,General Ward,Operational,2026-10-17,2026-12-17,0,750,Low
+EQ046,Ultrasound,ICU,Operational,2026-09-29,2026-11-29,2,3100,Medium
+EQ047,Defibrillator,OT,Operational,2026-10-23,2026-12-23,0,2100,High
+EQ048,ECG Machine,Emergency,Operational,2026-09-19,2026-11-19,1,1500,Medium
+EQ049,Autoclave,CSSD,Operational,2026-10-26,2026-12-26,2,4100,High
+EQ050,Infusion Pump,Cardiology,Operational,2026-10-04,2026-12-04,1,1000,Medium
